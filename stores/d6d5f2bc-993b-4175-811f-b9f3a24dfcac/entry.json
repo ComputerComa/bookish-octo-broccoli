@@ -1,0 +1,13 @@
+{
+  "uuid" : "d6d5f2bc-993b-4175-811f-b9f3a24dfcac",
+  "name" : "default-computercoma",
+  "categoryUuid" : "69aa5040-28dc-451e-b4ff-1192ce5e1e3c",
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 19.0,
+  "created" : "2026-11-30T19:30:46.655533700Z",
+  "tags" : [ ]
+}
