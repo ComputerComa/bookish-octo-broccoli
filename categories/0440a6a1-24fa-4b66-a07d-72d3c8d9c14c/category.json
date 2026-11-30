@@ -1,0 +1,17 @@
+{
+  "uuid" : "0440a6a1-24fa-4b66-a07d-72d3c8d9c14c",
+  "name" : "Digital Ocean",
+  "parentUuid" : "bfb0b51a-e7a3-4ce4-8878-8d4cb5828d6c",
+  "config" : {
+    "color" : "red",
+    "confirmAllConfigurationChanges" : null,
+    "confirmAllModifications" : null,
+    "defaultGatewayStore" : null,
+    "defaultIdentityStore" : null,
+    "dontAllowScripts" : null,
+    "sync" : true
+  },
+  "icon" : null,
+  "orderIndex" : 17.0,
+  "created" : "2026-11-30T19:19:35.060142500Z"
+}
