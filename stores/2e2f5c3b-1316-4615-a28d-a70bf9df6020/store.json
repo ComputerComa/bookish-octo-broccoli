@@ -1,0 +1,9 @@
+{
+  "secrets" : [ {
+    "name" : "ComputerComa",
+    "principal" : "73ad02fa-7fe7-4277-a966-f3a629e8257a",
+    "iteration" : 1,
+    "secret" : "0-gqUBbstAnBIOdUpBiiHCnw9a205LIlOn-feXFDbghizsqY3R7tdwwZXfw5RVhmwfja8-0TnibBbtM7JMupvY4CV-cPAQsQttYOtXtL7eaV8amaOws9wkTRH82DRwjjkHzuoXbCiynEBvEbxrdcyavqlZIZQHIPFQ8ZjOx50N2lS32A68gmG35Gql1OBTOMz6YY4Rjjid_wrc2Eb8muFqwigE3hHO4-FXht75WPA15-RTK_v_5CEr-c71VQFilYgjjLT1eOe5tIB6-tqb73wSVN6eYYkyHGpQOEvdqlFdiOnwhhyS9vVWb54awAZAqKlsdu9j_Xp2frLbt-oJJQ61ybNAWYUN5QuZWXrhnHJMztYbRBRUTV3dbCDPdSUrxyYbzY5dI2u0vIEk9EjIirJNxPXXzAofbu8IIFM3HAxksHHUtYk71oQuwIuofWIRkZKccotC_SzKKKdGBBXijDwK3KajTUSPIry6KCEeLdF1ZdLNm1QavOvyk=",
+    "token" : "iV4rUVZXrZQ0Q_pCUbRUtbobSlGxIOPeyN3dGJpxtAOB8otUKib5ZoxPYea4Yy4r3ex1shGSzgzefLQ9heE7hA=="
+  } ]
+}
