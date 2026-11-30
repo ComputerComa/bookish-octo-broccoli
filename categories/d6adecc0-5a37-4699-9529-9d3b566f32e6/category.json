@@ -1,0 +1,17 @@
+{
+  "uuid" : "d6adecc0-5a37-4699-9529-9d3b566f32e6",
+  "name" : "Homelab",
+  "parentUuid" : "bfb0b51a-e7a3-4ce4-8878-8d4cb5828d6c",
+  "config" : {
+    "color" : null,
+    "confirmAllConfigurationChanges" : null,
+    "confirmAllModifications" : null,
+    "defaultGatewayStore" : null,
+    "defaultIdentityStore" : null,
+    "dontAllowScripts" : null,
+    "sync" : true
+  },
+  "icon" : null,
+  "orderIndex" : 16.0,
+  "created" : "2026-11-30T19:18:52.517349500Z"
+}
