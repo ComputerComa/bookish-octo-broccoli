@@ -1,13 +1,9 @@
 {
-  "uuid" : "5053ff28-b784-4846-9782-387b9714f920",
-  "name" : "default-root",
-  "categoryUuid" : "69aa5040-28dc-451e-b4ff-1192ce5e1e3c",
-  "breakOutCategoryUuid" : null,
-  "color" : null,
-  "icon" : null,
-  "template" : false,
-  "pinToTop" : false,
-  "orderIndex" : 18.0,
-  "created" : "2026-11-30T19:27:38.578386300Z",
-  "tags" : [ ]
+  "secrets" : [ {
+    "name" : "ComputerComa",
+    "principal" : "73ad02fa-7fe7-4277-a966-f3a629e8257a",
+    "iteration" : 1,
+    "secret" : "BquRzwwsoOUT6xhV-6ruyTPu2odIzLAjJtzQ4-QlbnaFFjEaUPKgzYCJpbXFWdRVyaOMZrtaubDKb_HgYEbS-F9tusQ9IO7L8wbvQg6PJ4kuYPOhRtN8eqngKCFmSAso2oQOyXTUZMkY1vzisKBSsv4RKx6hd6xs4Ouqiu0G-0BVbJQN9VEjn2dMqswO4prn5pTaal5He4CKnL-sytAd9kt6FbdIwO4toc6Y06uB7qYblcSSv0MJAJwtim17G01qq09Xj-lypaqJnLScMiY9osxuQsqQReve821NZHNrRExT-M_JfCQHJm8RWxBsz3LN666dsGGHXSa3dhbSgvP_sTh9BNHE5RrkJbBE6E5IT9eZ8zjV4xaoFaTmzlAZbaa3Ax2W_Uc3cRp4bDah5pdhiXDg1pnqcrVuTHdNqA_pGAg_Drc-Gjl7mZXEyYqC851P5vRKTOzlVJjTJEHMywwfjZF1iawauFRBYpoVuBxfo1w3ERPaz9M5tbgp",
+    "token" : "8qRBfADt4MYtPBFT8Wsx2MeJvEVyOzCs4-usMJ4fTauCmwxjnLltpLPveie6KbH4oVGGXH2ZdD3JeIMHkGYu-A=="
+  } ]
 }
