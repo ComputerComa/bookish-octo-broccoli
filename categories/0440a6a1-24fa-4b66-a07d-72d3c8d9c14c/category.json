@@ -11,7 +11,7 @@
     "dontAllowScripts" : null,
     "sync" : true
   },
-  "icon" : null,
+  "icon" : "selfhst/digitalocean",
   "orderIndex" : 17.0,
   "created" : "2026-11-30T19:19:35.060142500Z"
 }
