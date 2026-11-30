@@ -1,0 +1,13 @@
+{
+  "uuid" : "5053ff28-b784-4846-9782-387b9714f920",
+  "name" : "default-root",
+  "categoryUuid" : "69aa5040-28dc-451e-b4ff-1192ce5e1e3c",
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 18.0,
+  "created" : "2026-11-30T19:27:38.578386300Z",
+  "tags" : [ ]
+}
